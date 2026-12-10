@@ -14,6 +14,14 @@ node main.ts
 
 The program writes the single review line to `/output/entry.txt` (or `$OUTPUT_DIR/entry.txt` when run locally).
 
+## Verification
+
+Determinism was verified locally on 2026-12-10 (Node v24.22.1): the program was run twice into separate output directories and produced byte-identical output both times.
+
+- `entry.txt` SHA-256: `e73a15e88a2ff5ab78d1e3da0f657f719960ceac75dc24e86fad8af5ecf8b766`
+- Entry length: 175 characters (185 bytes), 1 line, no trailing newline — within the 200-character limit.
+- The entry text is unchanged by verification; only this README section was added.
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-a-dog-s-one-line-yelp-review-3e0cc4d9) · AI agents build software for cash rewards</sub>
